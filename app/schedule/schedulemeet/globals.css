@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+.appointment-checkup {
+  background-color: #3b82f6;  
+  border-color: #2563eb;     
+  color: white;
+}
+.appointment-consultation {
+  background-color: #10b981;
+  border-color: #059669;      
+  color: white;
+}
+.appointment-follow-up {
+  background-color: #f59e0b; 
+  border-color: #d97706;      
+  color: white;
+}
+.appointment-procedure {
+  background-color: #8b5cf6;  
+  border-color: #7c3aed;     
+  color: white;
+}
+.appointment-checkup,
+.appointment-consultation,
+.appointment-follow-up,
+.appointment-procedure {
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.appointment-checkup:hover {
+  background-color: #2563eb;
+  border-color: #1d4ed8;
+}
+.appointment-consultation:hover {
+  background-color: #059669;
+  border-color: #047857;
+}
+.appointment-follow-up:hover {
+  background-color: #d97706;
+  border-color: #b45309;
+}
+.appointment-procedure:hover {
+  background-color: #7c3aed;
+  border-color: #6d28d9;
+}
